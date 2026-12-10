@@ -1,0 +1,14 @@
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Node dependencies
+node_modules/
